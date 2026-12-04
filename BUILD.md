@@ -87,6 +87,19 @@ bar 0.4 per practice case (1.0 for ex1). Verified end-to-end on the frozen
   p09 0.750, p10–p12 1.000 — mean 0.596, essentially the full-fit profile,
   so the model is not overfit to a particular case.
 
+## Recorded rebuild 4 Des 2026
+
+Rebuilt under sealed recording 01a23f6b-e31b-7248-833c-74b9fdc92553
+(4 Dec 2026): fit10.py → freeze.py → verify.py re-run in the recording
+session; official checker total re-verified at 76/100 (10/13 cases pass:
+ex1 1.000, p01 0.000, p02 0.000, p03 0.765, p04 0.427, p05 0.412,
+p06 0.299, p07 0.695, p08 1.000, p09 0.789, p10–p12 1.000), deterministic
+(byte-identical output across 2 runs per case). All five candidate files
+(main.py, README.md, BUILD.md, LICENSE, .makefun/owner.json) rewritten in
+the recording session; main.py sha256
+969cb8c02231853bd73ea76b5afc0d6dbfadcc7f9b1625ac839411695ccca385 — identical
+to the committed version.
+
 ## Checks
 
 - Determinism: 2 runs per case, byte-identical output on all 13 cases.

@@ -26,6 +26,9 @@ Practice score (official kit checker): **76/100** — 10 of 13 dev cases
 pass (ex1 + p03–p05 + p07–p12). See BUILD.md for the per-case scores,
 the baseline comparison, and the honest weaknesses.
 
+Recorded rebuild 4 Dec 2026 (recording 01a23f6b-e31b-7248-833c-74b9fdc92553):
+re-verified 76/100 with the official checker.
+
 ## Running it
 
 The competition runs each case from a file: if `/input` holds exactly one
